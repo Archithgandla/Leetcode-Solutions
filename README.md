@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Archithgandla/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Archithgandla/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Math
 |  |
@@ -25,5 +26,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Archithgandla/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Archithgandla/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
+## Hash Table
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Archithgandla/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
