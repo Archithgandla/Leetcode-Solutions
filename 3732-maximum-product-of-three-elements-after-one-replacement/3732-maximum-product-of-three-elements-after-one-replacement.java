@@ -1,25 +1,18 @@
 class Solution {
     public long maxProduct(int[] nums) {
         
-        long one = Long.MIN_VALUE,two = Long.MIN_VALUE,three = Long.MIN_VALUE;
+        PriorityQueue<Long> pq = new PriorityQueue<>((a,b) -> (int)(Math.abs(a)-Math.abs(b)));
 
         for(int num:nums){
+            pq.add((long)Math.abs(num));
 
-            if(Math.abs(num)>=Math.abs(one)){
-                three = two;
-                two = one;
-                one = num;
-            }
-            else if(Math.abs(num)>=Math.abs(two)){
-                three = two;
-                two = num;
-            }
-            else if(Math.abs(num)>=Math.abs(three))
-                three = num;
+            if(pq.size()>3)
+                pq.poll();
         }
 
-        
-        return Math.abs(one)*Math.abs(two)*(long)(1e5);
+        pq.poll();
+
+        return pq.poll()*pq.poll()*(long)1e5;
     }
 }
 
